@@ -7,7 +7,7 @@ This project demonstrates a complete Machine Learning workflow using the **Rando
 ## 🚀 Features 
 
 * Data loading and preprocessing
-* Missing value handling
+* Missing value handling 
 * Feature and target variable separation
 * Train-test data splitting
 * Feature scaling using StandardScaler
