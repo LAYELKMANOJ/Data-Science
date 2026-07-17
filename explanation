@@ -11,7 +11,7 @@ This project demonstrates a complete Machine Learning workflow using the **Rando
 * Feature and target variable separation
 * Train-test data splitting
 * Feature scaling using StandardScaler
-* Random Forest model training
+* Random Forest model training 
 * Prediction on unseen data
 * Model performance evaluation
 * Confusion matrix visualization
